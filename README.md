@@ -1,5 +1,7 @@
 # Desarrollo de una metodología de curaduría de bases de conocimiento para sistemas RAG en entidades públicas: el caso del POT de Medellín
 
+> **English:** Master's thesis (UPB, 2026). A knowledge-base curation methodology for RAG systems in public agencies, applied to Medellín's land-use plan (POT). Rule-based curation, with no language models, raised satisfactory answers from 33% to 57% and cut citations of repealed norms in conflicting questions from 35% to 10%.
+
 Trabajo de grado de la **Maestría en Ciencia de Datos** de la **Universidad Pontificia Bolivariana** (Medellín, 2026).
 
 - **Autores:** Sebastián Camilo Muñoz Palacio e Iván Andrés Velasco Arias
